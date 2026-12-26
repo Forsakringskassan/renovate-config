@@ -30,7 +30,7 @@
   "prettier": "@forsakringskassan/prettier-config",
   "devDependencies": {
     "@forsakringskassan/prettier-config": "3.7.20",
-    "renovate": "45.44.5"
+    "renovate": "45.49.6"
   },
   "engines": {
     "node": ">= 16",
